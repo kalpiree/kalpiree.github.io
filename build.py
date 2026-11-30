@@ -173,13 +173,11 @@ awards = """<ul class="compact-list"><li><strong>2026</strong> · FEIT HDR Excel
 cv=f'''
 <header class="page-header"><h1>Curriculum vitae</h1></header>
 <div class="cv-downloads">
-<a class="primary-link" href="/nitin-bisht-cv.pdf" download>CV · PDF</a>
+<a class="primary-link" href="/nitin-bisht-cv.pdf" download>Download academic CV (PDF)</a>
+<a class="primary-link" href="/publications.html">Publications and preprints</a>
 </div>
-<section>{heading("Research profile")}{profile}</section>
 <section>{heading("Education")}{education}</section>
 <section>{heading("Research and professional experience")}{experience}</section>
-<section>{heading("Peer-reviewed publications")}{publication_list("reviewed")}<p class="equal-note"><sup>*</sup> Equal contribution.</p></section>
-<section>{heading("Preprints and manuscripts")}{publication_list("preprint")}</section>
 <section>{heading("Invited talks")}<p><strong>Managing Uncertainty in Personalized Recommendation.</strong> STFG Workshop, IEEE ICDM 2026. Invited talk, 12 November 2026. {link("https://icdm-2026-workshop.netlify.app/#nitin-bisht","Programme")}</p></section>
 {training}
 <section id="awards">{heading("Fellowships and awards")}{awards}</section>

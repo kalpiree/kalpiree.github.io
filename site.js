@@ -1,4 +1,8 @@
 (() => {
+  if (location.pathname === "/cv.html" && location.hash.startsWith("#paper-")) {
+    location.replace("/publications.html" + location.hash);
+    return;
+  }
   const input = document.getElementById("publication-search");
   if (!input) return;
   const clear = document.getElementById("clear-search");

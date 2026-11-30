@@ -82,7 +82,7 @@ section{margin:28px 0 0}
 .subsection h3{margin:0 0 7px}
 .activity-context{font-size:.9375rem;line-height:1.5;margin-bottom:9px}
 .activity-list+.activity-context{margin:9px 0 0}
-.cv-downloads{padding-bottom:6px;margin-bottom:24px}
+.cv-downloads{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;padding-bottom:6px;margin-bottom:24px}
 .primary-link{display:inline-block;color:var(--link);font-size:.9375rem;text-decoration:underline}
 
 .cv-page .section-heading{border-bottom:1px solid var(--line);padding-bottom:7px}
