@@ -45,22 +45,22 @@
       <h3>ALIGN-Rec: Continual Recommendation under Heterogeneous Unlearning Requests</h3>
       <p class="authors"><strong>Nitin Bisht</strong>, Sumit Bisht, Tong Zhang, Yu Yang, Huan Huo, Guandong Xu</p>
       <p class="paper-meta"><span>NeurIPS 2026</span><span class="paper-links"><a href="https://openreview.net/forum?id=L8dS5AKSwG" class="" target="_blank" rel="noopener noreferrer">Paper</a></span></p>
-      <p class="paper-summary">When a recommender keeps learning, information a user asked it to forget can start influencing its predictions again. ALIGN-Rec controls later updates so the system can learn from new activity while limiting the return of deleted information, without retraining from scratch.</p>
+      <p class="paper-summary">Deleted behavior can resurface as a recommender learns, so ALIGN-Rec steers new updates away from those patterns without retraining. On movie ratings and product reviews, the gap between its rankings on deleted data and random guessing was 19–30% smaller than for the strongest competing method.</p>
     </article><article class="publication" id="paper-care" data-kind="reviewed" data-search="CARE: Adaptive Calibration for Reliable Recommendations Nitin Bisht Huan Huo Xiuwen Gong Guandong Xu ICML 2026 uncertainty calibration risk control distribution shift">
       <h3>CARE: Adaptive Calibration for Reliable Recommendations</h3>
       <p class="authors"><strong>Nitin Bisht</strong>, Huan Huo, Xiuwen Gong, Guandong Xu</p>
       <p class="paper-meta"><span>ICML 2026</span><span class="paper-links"><a href="https://proceedings.mlr.press/v306/bisht26b.html" class="" target="_blank" rel="noopener noreferrer">Paper</a></span></p>
-      <p class="paper-summary">People&#x27;s interests change, so recommendations can become less reliable after a model is deployed. CARE tracks these changes and adjusts how many items it recommends, keeping lists compact with statistical guarantees on recommendation quality.</p>
+      <p class="paper-summary">CARE adjusts how many items to recommend when a model starts missing a user’s changing interests. In tests across five domains, a book recommender included the reader’s next choice in 90.8% of lists, up from 83.5% with fixed calibration at the same average list length.</p>
     </article><article class="publication" id="paper-frag" data-kind="reviewed" data-search="FRAG: Fair Retrieval-Augmented Generation for LLM-based Sequential Recommendation Tong Zhang Nitin Bisht Zihao Li Xianzhi Wang Xiuwen Gong Guandong Xu WSDM 2027 LLM retrieval fairness recommendation">
       <h3>FRAG: Fair Retrieval-Augmented Generation for LLM-based Sequential Recommendation</h3>
       <p class="authors">Tong Zhang, <strong>Nitin Bisht</strong>, Zihao Li, Xianzhi Wang, Xiuwen Gong, Guandong Xu</p>
       <p class="paper-meta"><span>WSDM 2027<span class="meta-separator">·</span><span class="paper-note">Accepted for oral presentation</span></span></p>
-      <p class="paper-summary">LLM recommenders can repeatedly give some groups of items too little visibility. FRAG tracks this imbalance and changes which items the model considers next, improving exposure for overlooked groups while keeping recommendations relevant.</p>
+      <p class="paper-summary">Popular items can crowd others out before a language model sees them, so FRAG tracks past exposure and adjusts which items reach the shortlist. Across four datasets, it narrowed the exposure gap between popular and less popular items by 26–46% versus the strongest baseline.</p>
     </article><article class="publication" id="paper-mida" data-kind="reviewed" data-search="MIDA: Multi-Interest Decoding with Adaptive Aggregation for Session-based Recommendation Linjiang Guo* Nitin Bisht* Shiqing Wu Guandong Xu IEEE TKDE · Accepted September 2026 session recommendation multi interest decoding">
       <h3>MIDA: Multi-Interest Decoding with Adaptive Aggregation for Session-based Recommendation</h3>
       <p class="authors">Linjiang Guo<sup>*</sup>, <strong>Nitin Bisht</strong><sup>*</sup>, Shiqing Wu, Guandong Xu</p>
       <p class="paper-meta"><span>IEEE TKDE · Accepted September 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2610.34192" class="" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://doi.org/10.1109/TKDE.2026.3740693" class="" target="_blank" rel="noopener noreferrer">DOI</a></span></p>
-      <p class="paper-summary">Longer browsing sessions can make recommendations worse when models focus too heavily on recent clicks. MIDA identifies the different interests across a session and combines earlier choices with recent activity to improve the next recommendation.</p>
+      <p class="paper-summary">MIDA groups related clicks across a browsing session to recover interests that the latest clicks can obscure. Across four music and shopping datasets, all four models placed the next item in their top five more often with MIDA than with their original decoder.</p>
     </article>
 <p class="equal-note"><sup>*</sup> Equal contribution.</p>
 </section>

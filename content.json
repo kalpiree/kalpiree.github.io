@@ -21,7 +21,7 @@
       "venue": "WSDM 2027",
       "note": "Accepted for oral presentation",
       "links": [],
-      "summary": "LLM recommenders can repeatedly give some groups of items too little visibility. FRAG tracks this imbalance and changes which items the model considers next, improving exposure for overlooked groups while keeping recommendations relevant.",
+      "summary": "Popular items can crowd others out before a language model sees them, so FRAG tracks past exposure and adjusts which items reach the shortlist. Across four datasets, it narrowed the exposure gap between popular and less popular items by 26–46% versus the strongest baseline.",
       "tags": "LLM retrieval fairness recommendation"
     },
     {
@@ -60,7 +60,7 @@
           "url": "https://openreview.net/forum?id=L8dS5AKSwG"
         }
       ],
-      "summary": "When a recommender keeps learning, information a user asked it to forget can start influencing its predictions again. ALIGN-Rec controls later updates so the system can learn from new activity while limiting the return of deleted information, without retraining from scratch.",
+      "summary": "Deleted behavior can resurface as a recommender learns, so ALIGN-Rec steers new updates away from those patterns without retraining. On movie ratings and product reviews, the gap between its rankings on deleted data and random guessing was 19–30% smaller than for the strongest competing method.",
       "tags": "continual learning machine unlearning privacy recommendation"
     },
     {
@@ -85,7 +85,7 @@
           "url": "https://doi.org/10.1109/TKDE.2026.3740693"
         }
       ],
-      "summary": "Longer browsing sessions can make recommendations worse when models focus too heavily on recent clicks. MIDA identifies the different interests across a session and combines earlier choices with recent activity to improve the next recommendation.",
+      "summary": "MIDA groups related clicks across a browsing session to recover interests that the latest clicks can obscure. Across four music and shopping datasets, all four models placed the next item in their top five more often with MIDA than with their original decoder.",
       "tags": "session recommendation multi interest decoding"
     },
     {
@@ -106,7 +106,7 @@
           "url": "https://proceedings.mlr.press/v306/bisht26b.html"
         }
       ],
-      "summary": "People's interests change, so recommendations can become less reliable after a model is deployed. CARE tracks these changes and adjusts how many items it recommends, keeping lists compact with statistical guarantees on recommendation quality.",
+      "summary": "CARE adjusts how many items to recommend when a model starts missing a user’s changing interests. In tests across five domains, a book recommender included the reader’s next choice in 90.8% of lists, up from 83.5% with fixed calibration at the same average list length.",
       "tags": "uncertainty calibration risk control distribution shift"
     },
     {
