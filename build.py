@@ -110,7 +110,7 @@ home=f'''
 <section>{heading("News")}
 <ul class="news-list">
 <li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Our paper <a href="/publications.html#paper-hib-rec">HIB-Rec</a> was accepted for publication in IEEE TKDE.</span></li>
-<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Received the <a href="/cv.html#awards">FEIT HDR Excellence Award</a> at UTS.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Won the individual category of the <a href="/cv.html#awards">FEIT HDR Excellence Award</a> at UTS.</span></li>
 <li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Our paper <a href="/publications.html#paper-frag">FRAG</a> was accepted for an oral presentation at WSDM 2027.</span></li>
 <li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Gave an invited talk on <a href="/talks.html">managing uncertainty in personalized recommendation</a> at the ICDM 2026 STFG Workshop.</span></li>
 <li><time class="news-date" datetime="2026-09">Sep 2026</time><span>Our paper <a href="/publications.html#paper-align">ALIGN-Rec</a> was accepted at NeurIPS 2026.</span></li>
@@ -169,7 +169,7 @@ experience = row("Visiting Researcher","The Education University of Hong Kong","
 experience += row("Research Intern","L3S Research Center, Hannover","Oct 2022–Mar 2023","Used a gene-interaction network to constrain a PyTorch model trained on RNA sequencing data from patients with B-cell precursor acute lymphoblastic leukemia, identifying genes and expression thresholds associated with leukemia subtypes.")
 experience += row("Software Developer","Zorang (GSPANN), Gurugram","Jul–Nov 2023","Automated classification and summarization of scanned documents in Python, reducing processing time by 90%. Wrote a scraper to categorize products and recover missing SKU data.")
 experience += row("Academic Tutor (casual)","University of Technology Sydney","2024–2026","Tutored 200+ students in 48024 Programming 2 and 41181 Information Security and Management. Led deployment of a student-support system serving 500+ students, reducing support response times to 20 minutes.")
-awards = """<ul class="compact-list"><li><strong>2026</strong> · FEIT HDR Excellence Award (Individual), University of Technology Sydney.</li><li><strong>2023</strong> · ARC Discovery PhD Fellowship and IRS Scholarship, University of Technology Sydney.</li><li><strong>2023</strong> · Leibniz AI &amp; Security Fellowship, L3S Research Center.</li><li><strong>2022</strong> · DAAD Fellowship, German Academic Exchange Service.</li><li><strong>2020</strong> · Foundation for Excellence Scholarship and TITAN Merit Scholarship.</li></ul>"""
+awards = """<ul class="compact-list"><li><strong>2026</strong> · FEIT HDR Excellence Award (Individual Winner), University of Technology Sydney.</li><li><strong>2023</strong> · ARC Discovery PhD Fellowship and IRS Scholarship, University of Technology Sydney.</li><li><strong>2023</strong> · Leibniz AI &amp; Security Fellowship, L3S Research Center.</li><li><strong>2022</strong> · DAAD Fellowship, German Academic Exchange Service.</li><li><strong>2020</strong> · Foundation for Excellence Scholarship and TITAN Merit Scholarship.</li></ul>"""
 cv=f'''
 <header class="page-header"><h1>Curriculum vitae</h1></header>
 <div class="cv-downloads">
