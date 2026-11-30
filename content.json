@@ -21,7 +21,7 @@
       "venue": "WSDM 2027",
       "note": "Accepted for oral presentation",
       "links": [],
-      "summary": "Popular items can crowd others out before a language model sees them, so FRAG tracks past exposure and adjusts which items reach the shortlist. Across four datasets, it narrowed the exposure gap between popular and less popular items by 26–46% versus the strongest baseline.",
+      "summary": "FRAG adjusts an LLM recommender’s shortlist based on how often each item group has been shown. Across diverse datasets, it narrowed the exposure gap between popular and less popular items by 26–46% versus the best baseline.",
       "tags": "LLM retrieval fairness recommendation"
     },
     {
@@ -60,7 +60,7 @@
           "url": "https://openreview.net/forum?id=L8dS5AKSwG"
         }
       ],
-      "summary": "Deleted behavior can resurface as a recommender learns, so ALIGN-Rec steers new updates away from those patterns without retraining. On movie ratings and product reviews, the gap between its rankings on deleted data and random guessing was 19–30% smaller than for the strongest competing method.",
+      "summary": "ALIGN-Rec limits how much later training can restore the influence of interactions a user has deleted, without retraining the recommender from scratch. Compared with the strongest baseline, it improved top-five ranking quality for retained interactions by 1.6% on movie ratings and 14.5% on retail product reviews.",
       "tags": "continual learning machine unlearning privacy recommendation"
     },
     {
@@ -106,7 +106,7 @@
           "url": "https://proceedings.mlr.press/v306/bisht26b.html"
         }
       ],
-      "summary": "CARE adjusts how many items to recommend when a model starts missing a user’s changing interests. In tests across five domains, a book recommender included the reader’s next choice in 90.8% of lists, up from 83.5% with fixed calibration at the same average list length.",
+      "summary": "CARE adjusts recommendation list length as user preferences change, without retraining the underlying model. Across four models and five datasets spanning movies, music and online retail, the lists included users’ next choices 90–91% of the time, compared with 82–87% under fixed calibration.",
       "tags": "uncertainty calibration risk control distribution shift"
     },
     {
