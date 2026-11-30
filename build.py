@@ -146,10 +146,15 @@ training = f'''<section>{heading("Professional development")}
 {row("Technical Alignment Research Accelerator (TARA)","Participant · Hong Kong cohort","Sep–Dec 2026 · In progress","Technical AI safety training based on the ARENA curriculum, covering transformer architectures, mechanistic interpretability, reinforcement learning, and model evaluation.")}
 <p>{link("https://www.taraprogram.org/","Programme")}</p></section>'''
 
+ensur_paper = next(paper for paper in PUBS if paper["id"] == "ensur")
+ensur_link = link(next(item["url"] for item in ensur_paper["links"] if item["label"] == "Paper"), ensur_paper["title"])
+sydney_programme = link("https://www.eventbrite.com.au/e/ai-conference-paper-highlights-by-sydney-ai-meetup-tickets-1408705238289", "Programme")
+
 talks=f'''
 <header class="page-header"><h1>Talks &amp; teaching</h1></header>
 <section class="section-card"><h2>Invited talks</h2>
-<ul class="activity-list"><li><strong>November 2026.</strong> <em>Managing Uncertainty in Personalized Recommendation.</em> Invited talk, STFG Workshop, IEEE ICDM 2026. {link("https://icdm-2026-workshop.netlify.app/#nitin-bisht","Programme")}</li></ul>
+<ul class="activity-list"><li><strong>November 2026.</strong> <em>Managing Uncertainty in Personalized Recommendation.</em> Invited talk, STFG Workshop, IEEE ICDM 2026. {link("https://icdm-2026-workshop.netlify.app/#nitin-bisht","Programme")}</li>
+<li><strong>June 2025.</strong> Presented our ICML 2025 paper, <em>{ensur_link}</em>, at the Sydney AI Meetup, University of Sydney. {sydney_programme}</li></ul>
 </section>
 <section class="section-card"><h2>Teaching and service</h2>
 <div class="subsection"><h3>Teaching</h3><p class="activity-context">Academic Tutor (casual), University of Technology Sydney, 2024–2026.</p>
@@ -178,7 +183,8 @@ cv=f'''
 </div>
 <section>{heading("Education")}{education}</section>
 <section>{heading("Research and professional experience")}{experience}</section>
-<section>{heading("Invited talks")}<p><strong>Managing Uncertainty in Personalized Recommendation.</strong> STFG Workshop, IEEE ICDM 2026. Invited talk, 12 November 2026. {link("https://icdm-2026-workshop.netlify.app/#nitin-bisht","Programme")}</p></section>
+<section>{heading("Invited talks")}<p><strong>Managing Uncertainty in Personalized Recommendation.</strong> STFG Workshop, IEEE ICDM 2026. Invited talk, 12 November 2026. {link("https://icdm-2026-workshop.netlify.app/#nitin-bisht","Programme")}</p>
+<p><strong>{ensur_link}.</strong> Invited presentation on our ICML 2025 paper at the Sydney AI Meetup, University of Sydney, 25 June 2025. {sydney_programme}</p></section>
 {training}
 <section id="awards">{heading("Fellowships and awards")}{awards}</section>
 <section>{heading("Academic service")}<p>Reviewer for ICLR, ICML, NeurIPS, KDD, AAAI, and WWW (The Web Conference).</p></section>
