@@ -2,7 +2,7 @@
 
 A static academic website with Home, Publications, Talks & Others, and CV pages. All website files, editable sources, and the current CV are in the repository root.
 
-Repository: [kalpiree/kalpiree.github.io](https://github.com/kalpiree/kalpiree.github.io). Website address after publication: [https://kalpiree.github.io/](https://kalpiree.github.io/).
+Repository: [kalpiree/kalpiree.github.io](https://github.com/kalpiree/kalpiree.github.io). Website address after publication: [https://nitinbisht.com/](https://nitinbisht.com/).
 
 ## Publish with GitHub Pages
 
@@ -13,7 +13,7 @@ Repository: [kalpiree/kalpiree.github.io](https://github.com/kalpiree/kalpiree.g
 5. Under **Branch**, choose **main** and **/(root)**, then click **Save**.
 6. Wait for deployment, then use **Visit site** in **Settings > Pages**. GitHub documentation says publication can take up to 10 minutes.
 
-The site uses root-relative links for the account website at `https://kalpiree.github.io/`. The empty `.nojekyll` file tells GitHub Pages to serve the prebuilt static files. No custom workflow is required.
+The site uses root-relative links for the account website at `https://nitinbisht.com/`. The empty `.nojekyll` file tells GitHub Pages to serve the prebuilt static files. No custom workflow is required.
 
 Official GitHub instructions, checked 25 November 2026:
 
