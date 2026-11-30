@@ -31,13 +31,12 @@ def publication(p, summary=False):
     subtitle = e(p["venue"])
     if p.get("note"):
         subtitle += f'<span class="meta-separator">·</span><span class="paper-note">{e(p["note"])}</span>'
-    desc = f'<p class="paper-summary">{e(p["summary"])}</p>' if summary and p.get("summary") else ""
+    desc = f'\n      <p class="paper-summary">{e(p["summary"])}</p>' if summary and p.get("summary") else ""
     searchable = " ".join([p["title"]," ".join(p["authors"]),p["venue"],p.get("tags","")])
     return f'''<article class="publication" id="paper-{e(p['id'])}" data-kind="{e(p['type'])}" data-search="{e(searchable)}">
       <h3>{e(p["title"])}</h3>
       <p class="authors">{author_names(p["authors"])}</p>
-      <p class="paper-meta"><span>{subtitle}</span>{f'<span class="paper-links">{paper_links}</span>' if paper_links else ''}</p>
-      {desc}
+      <p class="paper-meta"><span>{subtitle}</span>{f'<span class="paper-links">{paper_links}</span>' if paper_links else ''}</p>{desc}
     </article>'''
 
 def publication_list(kind, summary=False):
@@ -53,26 +52,25 @@ def row(title, place, date, description=""):
       {f'<p>{e(description)}</p>' if description else ''}
     </article>'''
 
-def sidebar():
+def sidebar(home):
+    name = '<h1 class="profile-name">Nitin Bisht</h1>' if home else '<a class="profile-name" href="/">Nitin Bisht</a>'
     return f'''<aside class="profile" aria-label="Profile">
-      <a class="profile-name" href="/">Nitin Bisht</a>
+      {name}
       <a class="portrait-link" href="/" aria-label="Nitin Bisht home"><img class="portrait" src="/nitin-bisht.jpg" width="200" height="200" alt="Nitin Bisht"></a>
       <div class="profile-details">
-      <p class="profile-role">PhD candidate<br><a href="https://www.uts.edu.au/" target="_blank" rel="noopener noreferrer">University of Technology Sydney</a></p>
+      <p class="profile-role">PhD candidate<br><a href="https://www.uts.edu.au/" target="_blank" rel="noopener noreferrer">University of Technology Sydney</a><br><small>Expected completion in April 2027</small></p>
       <p class="profile-role">Visiting Researcher<br><a href="https://www.eduhk.hk/" target="_blank" rel="noopener noreferrer">The Education University of Hong Kong</a></p>
-      <div class="profile-links">{link("mailto:"+DATA["email"],"Mail")}{link(DATA["linkedin"],"LinkedIn")}{link("/nitin-bisht-cv.pdf","CV")}</div>
-      <div class="profile-block"><h2>About me</h2><p>I am a PhD candidate at UTS and a Visiting Researcher at EdUHK. Expected PhD completion: April 2027.</p></div>
-      <div class="profile-block"><h2>Research interests</h2><p>Uncertainty quantification, statistical risk control, continual learning, recommender systems, and large language models.</p></div>
+      <div class="profile-links">{link("mailto:"+DATA["email"],"Email")}{link(DATA["linkedin"],"LinkedIn")}{link("/nitin-bisht-cv.pdf","CV (PDF)")}</div>
       <div class="profile-block"><h2>Scholarships</h2><p>ARC Discovery PhD Fellowship and IRS Scholarship, University of Technology Sydney.</p></div>
       </div>
     </aside>'''
 
 def page(slug, title, content, description):
     nav = []
-    for path,label in [("","Home"),("publications","Detailed Publications"),("talks","Talks & Others"),("cv","CV")]:
+    for path,label in [("","Home"),("publications","Publications"),("talks","Talks & teaching"),("cv","CV")]:
         href = "/"+(path+".html" if path else "")
         current=' aria-current="page"' if path==slug else ""
-        nav.append(f'<a href="{href}"{current}>{label}</a>')
+        nav.append(f'<a href="{href}"{current}>{e(label)}</a>')
     doc=f'''<!doctype html>
 <html lang="en">
 <head>
@@ -90,7 +88,7 @@ def page(slug, title, content, description):
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="site-shell">
-{sidebar()}
+{sidebar(home=not slug)}
 <div class="content-column">
 <nav class="top-nav" aria-label="Main navigation">{"".join(nav)}</nav>
 <main id="main" tabindex="-1" class="{e(slug or 'home')}-page">{content}</main>
@@ -103,31 +101,29 @@ def page(slug, title, content, description):
     dest.write_text(doc)
 
 profile = f'<p class="research-profile">{e(DATA["profile"])}</p>'
-intro = """<p>I am a PhD candidate in Artificial Intelligence at the University of Technology Sydney and a visiting researcher at The Education University of Hong Kong. I expect to complete my PhD in April 2027.</p>"""
 selected_ids=["align","care","frag","mida"]
 selected="".join(publication(next(p for p in PUBS if p["id"]==pid),True) for pid in selected_ids)
 home=f'''
 
-<div class="introduction">{intro}{profile}</div>
+<div class="introduction">{profile}</div>
 
-<section>{heading("Recent updates")}
+<section>{heading("News")}
 <ul class="news-list">
+<li><span class="news-date"><time datetime="2026-11-28">28 Nov 2026</time></span><span>Our paper <a href="/publications.html#paper-hib-rec">HIB-Rec</a>, on in-history bias in session-based recommendation, was accepted at IEEE TKDE.</span></li>
 <li><span class="news-date">Nov 2026</span><span>Winner of the <a href="/cv.html#awards">2026 FEIT HDR Excellence Award (Individual)</a>, University of Technology Sydney.</span></li>
 <li><span class="news-date">Nov 2026</span><span>Invited talk on <a href="/talks.html">Managing Uncertainty in Personalized Recommendation</a> at the STFG Workshop, IEEE ICDM 2026.</span></li>
 <li><span class="news-date">WSDM 2027</span><span><a href="/publications.html#paper-frag">FRAG</a> accepted for oral presentation.</span></li>
 <li><span class="news-date">September 2026</span><span><a href="/publications.html#paper-mida">MIDA</a> accepted by IEEE TKDE. Co-first author with Linjiang Guo.</span></li>
 <li><span class="news-date">NeurIPS 2026</span><span><a href="/publications.html#paper-align">ALIGN-Rec</a> accepted.</span></li>
 </ul></section>
-<section>{heading("Selected work",'<a class="section-link" href="/publications.html">All publications</a>')}
+<section>{heading("Selected papers",'<a class="section-link" href="/publications.html">All publications</a>')}
 {selected}
 </section>
-<section class="contact-section">{heading("Contact")}<p>For research and professional enquiries, contact me at <a href="mailto:{e(DATA['email'])}">{e(DATA['email'])}</a>.</p></section>
 '''
 page("","Home",home,DATA["profile"])
 
 publications=f'''
-<header class="page-header"><h1>Publications</h1>
-<p class="page-intro">Peer-reviewed papers, preprints, and manuscripts.</p></header>
+<header class="page-header"><h1>Publications</h1></header>
 <div class="publication-tools">
 <div class="publication-jumps"><a href="#peer-reviewed">Peer-reviewed publications</a><a href="#preprints">Preprints and manuscripts</a></div>
 <label for="publication-search">Search publications</label>
@@ -150,21 +146,21 @@ training = f'''<section>{heading("Professional development")}
 <p>{link("https://www.taraprogram.org/","Programme")}</p></section>'''
 
 talks=f'''
-<p class="page-intro">Invited talks, teaching, academic service, and professional development.</p>
-<section class="section-card"><h2>Talks</h2>
+<header class="page-header"><h1>Talks &amp; teaching</h1></header>
+<section class="section-card"><h2>Invited talks</h2>
 <ul class="activity-list"><li><strong>November 2026.</strong> <em>Managing Uncertainty in Personalized Recommendation.</em> Invited talk, STFG Workshop, IEEE ICDM 2026. {link("https://icdm-2026-workshop.netlify.app/#nitin-bisht","Programme")}</li></ul>
 </section>
-<section class="section-card"><h2>Others</h2>
-<div class="subsection"><h3>Reviewer</h3><p class="activity-context">NeurIPS · ICML · ICLR · AAAI · KDD · WWW (The Web Conference)</p></div>
+<section class="section-card"><h2>Teaching and service</h2>
 <div class="subsection"><h3>Teaching</h3><p class="activity-context">Academic Tutor (casual), University of Technology Sydney, 2024–2026.</p>
 <ul class="activity-list"><li>48024 Programming 2</li><li>41181 Information Security and Management</li></ul>
 <p class="activity-context">Tutored 200+ students and led deployment of a student-support system serving 500+ students, reducing support response times to 20 minutes.</p></div>
+<div class="subsection"><h3>Reviewing</h3><p class="activity-context">NeurIPS · ICML · ICLR · AAAI · KDD · WWW (The Web Conference)</p></div>
 <div class="subsection"><h3>Professional development</h3>
 <ul class="activity-list"><li><strong>{link("https://www.taraprogram.org/","Technical Alignment Research Accelerator (TARA)")}.</strong> Participant, Hong Kong cohort. September–December 2026 (in progress).</li></ul>
 <p class="activity-context">ARENA-based technical AI safety training in transformers, mechanistic interpretability, reinforcement learning, and model evaluation.</p></div>
 </section>
 '''
-page("talks","Talks & Others",talks,"Invited talks, teaching and academic service by Nitin Bisht.")
+page("talks","Talks & teaching",talks,"Invited talks, teaching and academic service by Nitin Bisht.")
 
 education = row("PhD candidate in Artificial Intelligence","University of Technology Sydney","Expected completion: April 2027","Thesis: Advanced Statistical Approaches for Robust Recommender Systems.")
 education += row("Medical Imaging and Informatics","IIT Kharagpur","","Thesis: Early Detection of Oral Cancer. Combined thermal imaging and clinical data for classification. DAAD KOSPIE exchange at Leibniz University Hannover.")
@@ -191,7 +187,6 @@ cv=f'''
 <section>{heading("Technical skills")}
 <dl class="skills-list"><div><dt>Programming</dt><dd>Python, C++, Java, Git</dd></div><div><dt>ML and data</dt><dd>PyTorch, scikit-learn, NumPy, pandas, OpenCV</dd></div><div><dt>Methods</dt><dd>Conformal prediction, statistical risk control, recommendation, retrieval-augmented generation, knowledge editing, machine unlearning, and parameter-efficient adaptation.</dd></div></dl>
 </section>
-<section>{heading("References")}<p>References available upon request.</p></section>
 '''
 page("cv","Curriculum vitae",cv,"Nitin Bisht's academic CV, research and engineering experience, publications, talks, teaching and awards.")
 print("Built Home, Publications, Talks and CV.")
