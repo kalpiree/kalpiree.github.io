@@ -109,15 +109,16 @@ home=f'''
 
 <section>{heading("News")}
 <ul class="news-list">
-<li><span class="news-date"><time datetime="2026-11-28">28 Nov 2026</time></span><span>Our paper <a href="/publications.html#paper-hib-rec">HIB-Rec</a>, on in-history bias in session-based recommendation, was accepted at IEEE TKDE.</span></li>
-<li><span class="news-date">Nov 2026</span><span>Winner of the <a href="/cv.html#awards">2026 FEIT HDR Excellence Award (Individual)</a>, University of Technology Sydney.</span></li>
-<li><span class="news-date">Nov 2026</span><span>Invited talk on <a href="/talks.html">Managing Uncertainty in Personalized Recommendation</a> at the STFG Workshop, IEEE ICDM 2026.</span></li>
-<li><span class="news-date">WSDM 2027</span><span><a href="/publications.html#paper-frag">FRAG</a> accepted for oral presentation.</span></li>
-<li><span class="news-date">September 2026</span><span><a href="/publications.html#paper-mida">MIDA</a> accepted by IEEE TKDE. Co-first author with Linjiang Guo.</span></li>
-<li><span class="news-date">NeurIPS 2026</span><span><a href="/publications.html#paper-align">ALIGN-Rec</a> accepted.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Our paper <a href="/publications.html#paper-hib-rec">HIB-Rec</a> was accepted for publication in IEEE TKDE.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>I received the <a href="/cv.html#awards">FEIT HDR Excellence Award</a> at UTS.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Our paper <a href="/publications.html#paper-frag">FRAG</a> was accepted for an oral presentation at WSDM 2027.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>I gave an invited talk on <a href="/talks.html">managing uncertainty in personalized recommendation</a> at the ICDM 2026 STFG Workshop.</span></li>
+<li><time class="news-date" datetime="2026-09">Sep 2026</time><span>Our paper <a href="/publications.html#paper-align">ALIGN-Rec</a> was accepted at NeurIPS 2026.</span></li>
+<li><time class="news-date" datetime="2026-09">Sep 2026</time><span>Our paper <a href="/publications.html#paper-mida">MIDA</a> was accepted for publication in IEEE TKDE.</span></li>
 </ul></section>
 <section>{heading("Selected papers",'<a class="section-link" href="/publications.html">All publications</a>')}
 {selected}
+<p class="equal-note"><sup>*</sup> Equal contribution.</p>
 </section>
 '''
 page("","Home",home,DATA["profile"])
@@ -168,14 +169,13 @@ experience = row("Visiting Researcher","The Education University of Hong Kong","
 experience += row("Research Intern","L3S Research Center, Hannover","Oct 2022–Mar 2023","Used a gene-interaction network to constrain a PyTorch model trained on RNA sequencing data from patients with B-cell precursor acute lymphoblastic leukemia, identifying genes and expression thresholds associated with leukemia subtypes.")
 experience += row("Software Developer","Zorang (GSPANN), Gurugram","Jul–Nov 2023","Automated classification and summarization of scanned documents in Python, reducing processing time by 90%. Wrote a scraper to categorize products and recover missing SKU data.")
 experience += row("Academic Tutor (casual)","University of Technology Sydney","2024–2026","Tutored 200+ students in 48024 Programming 2 and 41181 Information Security and Management. Led deployment of a student-support system serving 500+ students, reducing support response times to 20 minutes.")
-awards = """<ul class="compact-list"><li><strong>2026</strong> · Winner, FEIT HDR Excellence Award (Individual), University of Technology Sydney.</li><li><strong>2023</strong> · ARC Discovery PhD Fellowship and IRS Scholarship, University of Technology Sydney.</li><li><strong>2023</strong> · Leibniz AI &amp; Security Fellowship, L3S Research Center.</li><li><strong>2022</strong> · DAAD Fellowship, German Academic Exchange Service.</li><li><strong>2020</strong> · Foundation for Excellence Scholarship and TITAN Merit Scholarship.</li></ul>"""
+awards = """<ul class="compact-list"><li><strong>2026</strong> · FEIT HDR Excellence Award (Individual), University of Technology Sydney.</li><li><strong>2023</strong> · ARC Discovery PhD Fellowship and IRS Scholarship, University of Technology Sydney.</li><li><strong>2023</strong> · Leibniz AI &amp; Security Fellowship, L3S Research Center.</li><li><strong>2022</strong> · DAAD Fellowship, German Academic Exchange Service.</li><li><strong>2020</strong> · Foundation for Excellence Scholarship and TITAN Merit Scholarship.</li></ul>"""
 cv=f'''
 <header class="page-header"><h1>Curriculum vitae</h1></header>
 <div class="cv-downloads">
 <a class="primary-link" href="/nitin-bisht-cv.pdf" download>CV · PDF</a>
 </div>
-<section>{heading("Research profile")}{profile}
-<p>10+ peer-reviewed publications, including NeurIPS, ICML, AAAI, SIGIR, WSDM, CIKM, and IEEE TKDE.</p></section>
+<section>{heading("Research profile")}{profile}</section>
 <section>{heading("Education")}{education}</section>
 <section>{heading("Research and professional experience")}{experience}</section>
 <section>{heading("Peer-reviewed publications")}{publication_list("reviewed")}<p class="equal-note"><sup>*</sup> Equal contribution.</p></section>

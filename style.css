@@ -125,7 +125,7 @@ dd{margin:0}
   .site-footer{margin-top:1.75rem}
 }
 @media(max-width:480px){
-  .news-list li{grid-template-columns:minmax(0,1fr);gap:.1rem;margin-bottom:.8rem}
+  .news-list li{grid-template-columns:4.5rem minmax(0,1fr);column-gap:.65rem;margin-bottom:.8rem}
   .section-link{white-space:normal}
 }
 @media(max-width:390px){
