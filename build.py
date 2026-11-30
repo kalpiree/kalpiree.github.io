@@ -110,9 +110,9 @@ home=f'''
 <section>{heading("News")}
 <ul class="news-list">
 <li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Our paper <a href="/publications.html#paper-hib-rec">HIB-Rec</a> was accepted for publication in IEEE TKDE.</span></li>
-<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>I received the <a href="/cv.html#awards">FEIT HDR Excellence Award</a> at UTS.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Received the <a href="/cv.html#awards">FEIT HDR Excellence Award</a> at UTS.</span></li>
 <li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Our paper <a href="/publications.html#paper-frag">FRAG</a> was accepted for an oral presentation at WSDM 2027.</span></li>
-<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>I gave an invited talk on <a href="/talks.html">managing uncertainty in personalized recommendation</a> at the ICDM 2026 STFG Workshop.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Gave an invited talk on <a href="/talks.html">managing uncertainty in personalized recommendation</a> at the ICDM 2026 STFG Workshop.</span></li>
 <li><time class="news-date" datetime="2026-09">Sep 2026</time><span>Our paper <a href="/publications.html#paper-align">ALIGN-Rec</a> was accepted at NeurIPS 2026.</span></li>
 <li><time class="news-date" datetime="2026-09">Sep 2026</time><span>Our paper <a href="/publications.html#paper-mida">MIDA</a> was accepted for publication in IEEE TKDE.</span></li>
 </ul></section>
