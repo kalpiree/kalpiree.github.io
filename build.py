@@ -101,7 +101,7 @@ def page(slug, title, content, description):
     dest.write_text(doc)
 
 profile = f'<p class="research-profile">{e(DATA["profile"])}</p>'
-selected_ids=["align","care","frag","mida"]
+selected_ids=["align","care","taper","mida"]
 selected="".join(publication(next(p for p in PUBS if p["id"]==pid),True) for pid in selected_ids)
 home=f'''
 
@@ -111,6 +111,7 @@ home=f'''
 <ul class="news-list">
 <li><time class="news-date" datetime="2026-12">Dec 2026</time><span>Our paper <a href="/publications.html#paper-taper">TAPER-Rec</a> was accepted at AAAI 2027 (13.2% main-track acceptance rate).</span></li>
 <li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Named the individual winner of the <a href="/cv.html#awards">FEIT HDR Excellence Award</a> at UTS.</span></li>
+<li><time class="news-date" datetime="2026-11">Nov 2026</time><span>Our paper <a href="/publications.html#paper-frag">FRAG</a> was accepted for oral presentation at WSDM 2027.</span></li>
 <li><time class="news-date" datetime="2026-09">Sep 2026</time><span>Our paper <a href="/publications.html#paper-align">ALIGN-Rec</a> was accepted at NeurIPS 2026.</span></li>
 </ul></section>
 <section>{heading("Selected papers",'<a class="section-link" href="/publications.html">All publications</a>')}
