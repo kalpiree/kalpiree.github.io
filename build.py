@@ -60,7 +60,7 @@ def sidebar(home):
       <div class="profile-details">
       <p class="profile-role">PhD candidate<br><a href="https://www.uts.edu.au/" target="_blank" rel="noopener noreferrer">University of Technology Sydney</a><br><small>Expected completion in April 2027</small></p>
       <p class="profile-role">Visiting Researcher<br><a href="https://www.eduhk.hk/" target="_blank" rel="noopener noreferrer">The Education University of Hong Kong</a></p>
-      <div class="profile-links">{link("mailto:"+DATA["email"],"Email")}{link(DATA["linkedin"],"LinkedIn")}{link("/nitin-bisht-cv.pdf","CV (PDF)")}</div>
+      <div class="profile-links">{link("mailto:"+DATA["email"],DATA["email"],"profile-email")}{link(DATA["linkedin"],"LinkedIn")}{link("/nitin-bisht-cv.pdf","CV (PDF)")}</div>
       <div class="profile-block"><h2>Scholarships</h2><p>ARC Discovery PhD Fellowship and IRS Scholarship, University of Technology Sydney.</p></div>
       </div>
     </aside>'''

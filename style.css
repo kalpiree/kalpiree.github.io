@@ -28,6 +28,7 @@ sup{font-size:.75em;line-height:0}
 .profile-role a{color:var(--link)}
 .profile-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 17px;font-size:.875rem;margin:19px 0 17px}
 .profile-links a{color:var(--link)}
+.profile-email{max-width:100%;overflow-wrap:anywhere}
 .profile-block h2{font-size:1.125rem;color:#4a4a4a;margin:17px 0 6px}
 .profile-block p{font-size:.90625rem;line-height:1.42;margin:0 0 15px}
 .top-nav{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 1.4rem;border-bottom:1px solid var(--line);margin:0 0 1.75rem;padding:0 0 .4rem}
